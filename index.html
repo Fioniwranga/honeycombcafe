@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey Comb Cafe | Premium Honey Sweetened Beverages</title>
+    <meta name="description" content="Experience the warm, cozy atmosphere of Honey Comb Cafe. We serve premium coffee sweetened naturally with honey instead of refined sugar.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Home Specific Styles */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(43, 26, 18, 0.7), rgba(43, 26, 18, 0.5)), url('assets/images/hero-bg.png') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--color-white);
+            padding: 0 2rem;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            color: var(--color-honey-gold);
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--color-cream);
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+        }
+        
+        .hero .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            color: var(--color-white);
+            font-size: 1.5rem;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0) translateX(-50%); }
+            40% { transform: translateY(-20px) translateX(-50%); }
+            60% { transform: translateY(-10px) translateX(-50%); }
+        }
+
+        /* About Section */
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            background-color: var(--color-white);
+        }
+
+        .about-image {
+            flex: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform var(--transition-slow);
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        /* Signature Section */
+        .signature-section {
+            background-color: var(--color-cream);
+        }
+
+        .signature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .signature-card {
+            background-color: var(--color-white);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-fast);
+        }
+
+        .signature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-bottom: 3px solid var(--color-honey-gold);
+        }
+
+        .signature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-honey-gold);
+        }
+
+        .signature-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Promise Section */
+        .promise-section {
+            background-color: var(--color-dark-brown);
+            color: var(--color-white);
+            text-align: center;
+        }
+
+        .promise-section .subtitle { color: var(--color-cream); }
+        .promise-section h2 { color: var(--color-honey-gold); }
+        .promise-section p { color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto 3rem; }
+
+        .promise-stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            color: var(--color-honey-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .about-section { flex-direction: column; }
+            .hero h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="nav-container fade-up delay-1">
+            <a href="index.html" class="logo">Honey Comb <span>CAFE</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content fade-up delay-2">
+            <h1>Brewed Coffee.<br>Golden Honey.<br>Perfect Conversations.</h1>
+            <p>A health conscious sanctuary where every cup is naturally sweetened.</p>
+            <a href="menu.html" class="btn btn-primary">Discover Our Menu</a>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- About Snippet Section -->
+    <section class="about-section container" id="about">
+        <div class="about-image fade-up">
+            <img src="assets/images/cafe-vibe.png" alt="Warm cozy cafe ambience with coffee and honey">
+        </div>
+        <div class="about-text fade-up delay-1">
+            <div class="subtitle">Our Philosophy</div>
+            <h2>Nature's Liquid Gold</h2>
+            <p>At Honey Comb Cafe, we believe in the harmony of rich, bold coffee and the smooth, natural sweetness of pure honey. We have completely eliminated refined sugars from our menu.</p>
+            <p>Our beans are ethically sourced and roasted to perfection, designed to pair flawlessly with local, artisanal honey. The result? A healthier, more flavorful, and deeply comforting experience.</p>
+            <a href="about.html" class="btn btn-outline" style="margin-top: 1.5rem;">Read Our Story</a>
+        </div>
+    </section>
+
+    <!-- Signature Offerings -->
+    <section class="signature-section">
+        <div class="container fade-up">
+            <div class="text-center">
+                <div class="subtitle">The Honey Comb Experience</div>
+                <h2>Signature Creations</h2>
+            </div>
+            
+            <div class="signature-grid">
+                <div class="signature-card fade-up delay-1">
+                    <div class="signature-icon">☕</div>
+                    <h3>Golden Honey Latte</h3>
+                    <p>Our classic espresso smoothed over with steamed milk and a generous swirl of organic clover honey.</p>
+                </div>
+                <div class="signature-card fade-up delay-2">
+                    <div class="signature-icon">🍯</div>
+                    <h3>Honeycomb Frappé</h3>
+                    <p>Chilled comfort. Blended ice, cold brew, almond milk, and raw honeycomb crumbles.</p>
+                </div>
+                <div class="signature-card fade-up delay-3">
+                    <div class="signature-icon">🍰</div>
+                    <h3>Honey Drizzle Pastries</h3>
+                    <p>Freshly baked health-conscious pastries sweetened exclusively with natural honey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promise / Why No Sugar Section -->
+    <section class="promise-section">
+        <div class="container fade-up">
+            <div class="subtitle">Why We Don't Use Sugar</div>
+            <h2>A Sweetness You Can Trust</h2>
+            <p>Refined sugar masks the complex notes of premium coffee. Honey exalts it. We chose health without sacrificing taste. Honey contains antioxidants, trace minerals, and provides a gentler, more sustained energy boost alongside your caffeine.</p>
+            
+            <div class="promise-stats fade-up delay-2">
+                <div class="stat-item">
+                    <h3>0%</h3>
+                    <p>Refined Sugar</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Natural Honey</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Ethical Sourcing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content fade-up">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">Honey Comb <span>CAFE</span></a>
+                <p>Brewed Coffee. Golden Honey. Perfect Conversations. A health conscious cafe.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>123 Healthy Avenue, Brew District</p>
+                <p>Phone: +1 234 567 890</p>
+                <p>Email: hello@honeycombcafe.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Mon - Sun</p>
+                <p>7:00 AM - 1:00 AM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Honey Comb Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

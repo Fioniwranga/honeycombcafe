@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Honey Comb Cafe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 12rem 2rem 6rem;
+            text-align: center;
+            background-color: var(--color-white);
+        }
+        .page-header h1 {
+            color: var(--color-honey-gold);
+        }
+        .gallery-section {
+            background-color: var(--color-cream);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            cursor: pointer;
+            aspect-ratio: 1;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(43, 26, 18, 0.4);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="inner-page">
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Honey Comb <span>CAFE</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container fade-up delay-1">
+            <div class="subtitle">Aesthetic</div>
+            <h1>Our Ambience</h1>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container gallery-grid fade-up">
+            
+            <div class="gallery-item">
+                <img src="assets/images/cafe-vibe.png" alt="Cafe ambiance">
+                <div class="gallery-overlay"></div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/honey-coffee.png" alt="Honey pouring into coffee">
+                <div class="gallery-overlay"></div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/hero-bg.png" alt="Interior cafe dark mood">
+                <div class="gallery-overlay"></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/honey-coffee.png" alt="Close up honey coffee">
+                <div class="gallery-overlay"></div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/hero-bg.png" alt="Espresso machine view">
+                <div class="gallery-overlay"></div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/cafe-vibe.png" alt="People enjoying coffee">
+                <div class="gallery-overlay"></div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">Honey Comb <span>CAFE</span></a>
+                <p>Brewed Coffee. Golden Honey. Perfect Conversations. A health conscious cafe.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>123 Healthy Avenue, Brew District</p>
+                <p>Phone: +1 234 567 890</p>
+                <p>Email: hello@honeycombcafe.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Mon - Sun</p>
+                <p>7:00 AM - 1:00 AM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Honey Comb Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

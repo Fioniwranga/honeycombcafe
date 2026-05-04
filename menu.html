@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Honey Comb Cafe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 12rem 2rem 6rem;
+            text-align: center;
+            background-color: var(--color-white);
+        }
+        .page-header h1 {
+            color: var(--color-honey-gold);
+        }
+        .menu-section {
+            background-color: var(--color-cream);
+        }
+        .menu-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .menu-category {
+            margin-bottom: 5rem;
+        }
+        .menu-category h2 {
+            border-bottom: 2px solid var(--color-honey-gold);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1.5rem;
+        }
+        .menu-item-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+            font-family: var(--font-body);
+        }
+        .menu-item-info p {
+            font-size: 0.9rem;
+            color: rgba(90, 75, 65, 0.8);
+            margin: 0;
+            max-width: 80%;
+        }
+        .menu-item-price {
+            font-weight: 600;
+            color: var(--color-honey-gold);
+            font-size: 1.1rem;
+        }
+        .menu-dots {
+            flex-grow: 1;
+            border-bottom: 1px dashed rgba(43, 26, 18, 0.2);
+            margin: 0 1rem;
+        }
+    </style>
+</head>
+<body class="inner-page">
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Honey Comb <span>CAFE</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container fade-up delay-1">
+            <div class="subtitle">100% refined sugar free</div>
+            <h1>Our Menu</h1>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="container menu-container">
+            
+            <div class="menu-category fade-up">
+                <h2>Classic Coffee</h2>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Espresso</h4>
+                        <p>A single shot of our rich artisan roast.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$3.00</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Americano</h4>
+                        <p>Espresso poured over hot water.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$3.50</div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Cappuccino</h4>
+                        <p>Espresso with steamed milk and a thick layer of micro-foam.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$4.50</div>
+                </div>
+            </div>
+
+            <div class="menu-category fade-up">
+                <h2>Honey Coffee Specials</h2>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Golden Honey Latte</h4>
+                        <p>Our classic espresso with steamed milk and smooth clover honey.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$5.50</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Cinnamon Honey Macchiato</h4>
+                        <p>Vanilla sweet cream, espresso, local honey drizzle, and cinnamon.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$6.00</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Honeycomb Frappé</h4>
+                        <p>Blended ice, cold brew, almond milk, and raw honeycomb crumbles.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$6.50</div>
+                </div>
+            </div>
+
+            <div class="menu-category fade-up">
+                <h2>Cold Beverages</h2>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Iced Honey Tea</h4>
+                        <p>Refreshing black tea gently sweetened with wildflower honey.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$4.00</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Cold Brew with Honey Cold Foam</h4>
+                        <p>Slow steeped for 18 hours, topped with lightly sweetened honey foam.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$5.00</div>
+                </div>
+            </div>
+
+            <div class="menu-category fade-up">
+                <h2>Desserts & Pastries</h2>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Honey Glazed Croissant</h4>
+                        <p>Flaky butter croissant baked with a thin glaze of natural honey.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$4.50</div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>Almond Honey Cake</h4>
+                        <p>Gluten-free almond cake entirely sweetened by raw organic honey.</p>
+                    </div>
+                    <div class="menu-dots"></div>
+                    <div class="menu-item-price">$6.50</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">Honey Comb <span>CAFE</span></a>
+                <p>Brewed Coffee. Golden Honey. Perfect Conversations. A health conscious cafe.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>123 Healthy Avenue, Brew District</p>
+                <p>Phone: +1 234 567 890</p>
+                <p>Email: hello@honeycombcafe.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Mon - Sun</p>
+                <p>7:00 AM - 1:00 AM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Honey Comb Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
